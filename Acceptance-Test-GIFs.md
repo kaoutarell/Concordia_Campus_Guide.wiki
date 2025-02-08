@@ -2,7 +2,8 @@ Acceptance test GIFs below were made for our project's features demonstration.
 
 ## AT-1: Campus Toggle
 
-https://github.com/user-attachments/assets/0098f747-3f8d-4446-894d-206d934badf6
+![campusToggle](https://github.com/user-attachments/assets/7a7aecc4-ad94-4e35-9be9-16145b3a6d7f)
+
 
 
 
