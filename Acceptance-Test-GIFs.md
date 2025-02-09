@@ -15,7 +15,6 @@ Acceptance test GIFs below were made for our project's features demonstration.
 ![AT7](https://github.com/user-attachments/assets/9036ac7b-2b26-49fd-8016-5ab54dc676dd)
 
 ## E2E: UI Flow of feature 1
-![E2E 1](https://drive.google.com/uc?id=1zlM7skg2mMbX7pfEorCX64Je7wErZUtx)
 
 
 
