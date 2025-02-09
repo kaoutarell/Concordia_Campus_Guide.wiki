@@ -9,6 +9,10 @@ Acceptance test GIFs below were made for our project's features demonstration.
 ## AT-3: 
 ## AT-4: Show Building Info
 ![showBuildingInfo mov](https://github.com/user-attachments/assets/9cb165ab-8d4e-48ed-a0b8-8241cb399582)
+## AT-6: Show Route Between Buildings
+![AT6](https://github.com/user-attachments/assets/501e33be-23a2-4a54-a1bd-b15e84a56ad4)
+## AT-7: Show Route Between Campus
+![AT7](https://github.com/user-attachments/assets/9036ac7b-2b26-49fd-8016-5ab54dc676dd)
 
 ## E2E: UI Flow of feature 1
 
