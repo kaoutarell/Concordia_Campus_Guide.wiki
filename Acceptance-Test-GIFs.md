@@ -3,6 +3,10 @@ Acceptance test GIFs below were made for our project's features demonstration.
 ## AT-1: Campus Toggle
 
 ![campusToggle](https://github.com/user-attachments/assets/7a7aecc4-ad94-4e35-9be9-16145b3a6d7f)
+## AT-2: 
+## AT-3: 
+## AT-4: Show Building Info
+![showBuildingInfo mov](https://github.com/user-attachments/assets/9cb165ab-8d4e-48ed-a0b8-8241cb399582)
 
 
 
