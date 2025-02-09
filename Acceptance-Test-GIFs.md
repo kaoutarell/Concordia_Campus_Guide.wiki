@@ -10,6 +10,8 @@ Acceptance test GIFs below were made for our project's features demonstration.
 ## AT-4: Show Building Info
 ![showBuildingInfo mov](https://github.com/user-attachments/assets/9cb165ab-8d4e-48ed-a0b8-8241cb399582)
 
+## E2E: UI Flow of feature 1
+
 
 
 
