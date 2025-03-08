@@ -7,6 +7,7 @@ Acceptance test GIFs below were made for our project's features demonstration.
 ![highlightBuildings mov](https://github.com/user-attachments/assets/f973c2fc-790b-4192-81f7-4c700ad9ad76)
 
 ## AT-3: 
+![AT-3 Show current location (1)](https://github.com/user-attachments/assets/cfd49d81-0f66-4f1e-97f7-de0ed0973ecd)
 ## AT-4: Show Building Info
 ![showBuildingInfo mov](https://github.com/user-attachments/assets/9cb165ab-8d4e-48ed-a0b8-8241cb399582)
 ## AT-6: Show Route Between Buildings
