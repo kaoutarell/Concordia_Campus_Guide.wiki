@@ -18,6 +18,12 @@ Acceptance test GIFs below were made for our project's features demonstration.
 ![AT8](https://github.com/user-attachments/assets/158abf87-c9b7-41b0-bc6c-185b78fa2469)
 ## AT-9: Multiple Transportation Methods
 ![AT9](https://github.com/user-attachments/assets/58f96e24-d9c7-4909-a8fc-aaebc1534b67)
+## AT-10: Points Of Interest
+![AT10](https://github.com/user-attachments/assets/d8b205a1-5af3-4252-b995-535f700bc907)
+## AT-11: Directions To Points Of Interest
+![AT11](https://github.com/user-attachments/assets/d162c536-d86b-4e9f-bff0-8de5aaa9d547)
+
+
 
 
 
