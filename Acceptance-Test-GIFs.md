@@ -16,7 +16,7 @@ Acceptance test GIFs below were made for our project's features demonstration.
 ![AT7](https://github.com/user-attachments/assets/9036ac7b-2b26-49fd-8016-5ab54dc676dd)
 ## AT-8: Show Outdoor Directions
 ![AT8](https://github.com/user-attachments/assets/158abf87-c9b7-41b0-bc6c-185b78fa2469)
-## AT-9: Multiple Transportations Methods
+## AT-9: Multiple Transportation Methods
 ![AT9](https://github.com/user-attachments/assets/58f96e24-d9c7-4909-a8fc-aaebc1534b67)
 
 
