@@ -14,6 +14,11 @@ Acceptance test GIFs below were made for our project's features demonstration.
 ![AT6](https://github.com/user-attachments/assets/501e33be-23a2-4a54-a1bd-b15e84a56ad4)
 ## AT-7: Show Route Between Campus
 ![AT7](https://github.com/user-attachments/assets/9036ac7b-2b26-49fd-8016-5ab54dc676dd)
+## AT-8: Show Outdoor Directions
+![AT8](https://github.com/user-attachments/assets/158abf87-c9b7-41b0-bc6c-185b78fa2469)
+
+
+
 
 ## E2E: UI Flow of feature 1
 [🔗 Demo Video](https://drive.google.com/file/d/1zlM7skg2mMbX7pfEorCX64Je7wErZUtx/view?usp=drive_link)
