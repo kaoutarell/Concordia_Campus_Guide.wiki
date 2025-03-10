@@ -22,6 +22,10 @@ Acceptance test GIFs below were made for our project's features demonstration.
 ![AT10](https://github.com/user-attachments/assets/d8b205a1-5af3-4252-b995-535f700bc907)
 ## AT-11: Directions To Points Of Interest
 ![AT11](https://github.com/user-attachments/assets/d162c536-d86b-4e9f-bff0-8de5aaa9d547)
+## AT-12: Show Indoor Direction
+![AT12](https://github.com/user-attachments/assets/52472024-d215-4663-8a8f-48dda99a971e)
+
+
 
 
 
