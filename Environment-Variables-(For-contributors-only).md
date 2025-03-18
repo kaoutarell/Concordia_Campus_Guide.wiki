@@ -1,0 +1,2 @@
+Please consult this document to setup the environment variables to run the project:
+[Concordia Campus Guide - Environment Variables](https://docs.google.com/document/d/14Z3hkfGxpJ2U-ciQ1J828Mtjx0CbsMY9zwv8RbGLfIs/edit?pli=1&tab=t.0)
