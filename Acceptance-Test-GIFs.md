@@ -29,9 +29,7 @@ Acceptance test GIFs below were made for our project's features demonstration.
 ## AT-14: Use Google Calendar To Find The Location Of The Next Class
 ![AT14](https://github.com/user-attachments/assets/7fcf3f6f-ab73-4e25-86c4-6837b24da5cb)
 ## AT-15: Indoor Navigation Between Buildings
-![AT15](https://github.com/user-attachments/assets/1ea30d78-8821-408b-a62c-18b2e2aefa42)
-
-
+![AT15](https://github.com/user-attachments/assets/1d7af90f-34d9-4c96-a17a-801b5c46fb0f)
 
 
 
