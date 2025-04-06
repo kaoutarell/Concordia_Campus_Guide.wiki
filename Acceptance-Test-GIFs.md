@@ -24,9 +24,10 @@ Acceptance test GIFs below were made for our project's features demonstration.
 ![AT11](https://github.com/user-attachments/assets/d162c536-d86b-4e9f-bff0-8de5aaa9d547)
 ## AT-12: Show Indoor Direction
 ![AT12](https://github.com/user-attachments/assets/52472024-d215-4663-8a8f-48dda99a971e)
-
-
-
+## AT-13: Connect To Google Calendar
+![AT13](https://github.com/user-attachments/assets/1b7f7993-9ed6-42cd-a355-793e11c00809)
+## AT-14: Use Google Calendar To Find The Location Of The Next Class
+![AT14](https://github.com/user-attachments/assets/93e0e1e9-a8fb-4649-8a4e-d18871b898e2)
 
 
 
