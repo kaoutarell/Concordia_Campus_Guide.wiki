@@ -30,6 +30,10 @@ Acceptance test GIFs below were made for our project's features demonstration.
 ![AT14](https://github.com/user-attachments/assets/7fcf3f6f-ab73-4e25-86c4-6837b24da5cb)
 ## AT-15: Indoor Navigation Between Buildings
 ![AT15](https://github.com/user-attachments/assets/1d7af90f-34d9-4c96-a17a-801b5c46fb0f)
+## AT-16: Indoor Navigation Between Campuses
+![AT16](https://github.com/user-attachments/assets/68e2d11e-1bed-400c-8ee4-f89cae113dec)
+## AT-17: Indoor Navigation Disability
+![AT17](https://github.com/user-attachments/assets/2e19752a-0818-4bba-9659-550287e24b68)
 
 
 
