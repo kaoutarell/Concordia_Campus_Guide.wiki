@@ -27,8 +27,7 @@ Acceptance test GIFs below were made for our project's features demonstration.
 ## AT-13: Connect To Google Calendar
 ![AT13](https://github.com/user-attachments/assets/1b7f7993-9ed6-42cd-a355-793e11c00809)
 ## AT-14: Use Google Calendar To Find The Location Of The Next Class
-![AT14](https://github.com/user-attachments/assets/93e0e1e9-a8fb-4649-8a4e-d18871b898e2)
-
+![AT14](https://github.com/user-attachments/assets/7fcf3f6f-ab73-4e25-86c4-6837b24da5cb)
 
 
 
